@@ -137,7 +137,7 @@ img, svg { max-width: 100%; height: auto; }
 .hero-lead { margin: 0 0 12px; color: var(--muted); font-size: 1.02rem; }
 .hero-tools { margin: 0 0 26px; font-size: .93rem; color: var(--muted); }
 
-.card-list { list-style: none; margin: 24px 0 40px; padding: 0; display: grid; gap: 14px; }
+.card-list { list-style: none; margin: 24px 0 40px; padding: 0; display: grid; gap: 14px; max-width: 880px; }
 
 .card > a {
   display: block; background: var(--surface); border: 1px solid var(--line);
@@ -226,18 +226,26 @@ img, svg { max-width: 100%; height: auto; }
 .table-wrap {
   margin: 20px 0 22px; overflow-x: auto; -webkit-overflow-scrolling: touch;
   border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface);
+  box-shadow: inset -14px 0 12px -14px rgba(16, 24, 40, .28);
 }
-.table-wrap table { width: 100%; border-collapse: collapse; font-size: .92rem; min-width: 420px; }
+.table-wrap:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.table-hint { display: none; }
+.table-wrap table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: .92rem; min-width: 480px; }
 .table-wrap th, .table-wrap td {
   padding: 10px 13px; text-align: left; border-bottom: 1px solid var(--line);
-  vertical-align: top; line-height: 1.55;
+  vertical-align: top; line-height: 1.5;
 }
 .table-wrap thead th {
   background: var(--surface-2); font-weight: 700; font-size: .86rem;
   color: var(--muted); white-space: nowrap;
 }
 .table-wrap tbody tr:last-child td { border-bottom: 0; }
-.table-wrap tbody tr:nth-child(even) td { background: color-mix(in srgb, var(--surface-2) 55%, transparent); }
+/* 첫 열은 가로로 밀어도 따라오게 (좁은 화면에서 행 이름을 잃지 않도록) */
+.table-wrap th:first-child, .table-wrap td:first-child {
+  position: sticky; left: 0; z-index: 1; background: var(--surface);
+  box-shadow: 1px 0 0 var(--line);
+}
+.table-wrap thead th:first-child { background: var(--surface-2); }
 .table-wrap .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .table-wrap .center { text-align: center; }
 
@@ -372,4 +380,9 @@ img, svg { max-width: 100%; height: auto; }
   .chart { padding: 15px 14px 12px; }
   .cta { padding: 16px; }
   .cta-btn { width: 100%; justify-content: center; }
+  /* 헤더 메뉴가 넘치지 않게 모바일에서는 두 개를 접는다 (푸터·본문에 링크 있음) */
+  .site-nav a:nth-child(3), .site-nav a:nth-child(4) { display: none; }
+  .table-hint { display: block; margin: -12px 0 22px; font-size: .78rem; color: var(--muted); }
+  .table-wrap table { min-width: 520px; font-size: .88rem; }
+  .table-wrap th, .table-wrap td { padding: 9px 10px; }
 }

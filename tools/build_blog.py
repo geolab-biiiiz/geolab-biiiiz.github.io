@@ -209,10 +209,15 @@ def render_table(rows: list[str]) -> str:
             val = cs[i] if i < len(cs) else ""
             tds.append(f"<td{cls(i)}>{inline(val)}</td>")
         body.append("<tr>" + "".join(tds) + "</tr>")
-    return (
-        '<div class="table-wrap"><table>'
-        f"<thead><tr>{head}</tr></thead><tbody>{''.join(body)}</tbody></table></div>"
+    table = (
+        '<div class="table-wrap" tabindex="0" role="group">'
+        "<table>"
+        f"<thead><tr>{head}</tr></thead><tbody>{''.join(body)}</tbody></table>"
+        "</div>"
     )
+    if len(header) >= 4:
+        table += '<p class="table-hint">표가 길면 좌우로 넘겨 보세요.</p>'
+    return table
 
 
 def render_chart(lines: list[str]) -> str:
