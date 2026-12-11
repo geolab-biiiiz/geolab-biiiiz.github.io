@@ -1,0 +1,42 @@
+{
+  "site": "생활 계산 노트",
+  "base_url": "https://geolab-biiiiz.github.io",
+  "generated": "2026-12-11T10:55:52+09:00",
+  "count": 2,
+  "posts": [
+    {
+      "slug": "incheon-airport-transfer-2026",
+      "title": "인천공항 가는 길 2026: 4,750원부터 택시 7만원까지, 인원과 일수로 답이 바뀐다",
+      "date": "2026-12-11",
+      "updated": "2026-12-11",
+      "category": "여행",
+      "tags": [
+        "인천공항",
+        "공항철도",
+        "공항버스",
+        "장기주차",
+        "여행경비"
+      ],
+      "description": "공항철도 일반열차 4,750원, 직통열차 13,000원, 리무진 17,000원, 택시 6만5천~7만5천원, 자차 장기주차 9,000원/일. 2026년 12월 요금표로 1인·2인·4인과 여행 일수별 실제 비용을 계산했습니다.",
+      "url": "https://geolab-biiiiz.github.io/blog/incheon-airport-transfer-2026/",
+      "source": "blog-src/posts/incheon-airport-transfer-2026.md"
+    },
+    {
+      "slug": "ev-charging-cost-2026",
+      "title": "전기차 충전요금 2026: 월 1,500km에 8만원과 16만원, 차이는 어디서 충전하느냐",
+      "date": "2026-12-11",
+      "updated": "2026-12-11",
+      "category": "전기차",
+      "tags": [
+        "전기차",
+        "충전요금",
+        "급속충전",
+        "E-pit",
+        "절약"
+      ],
+      "description": "2026년 8월부터 공공충전요금이 출력별 5단계로 바뀌었습니다. 월 1,500km를 타는 차가 완속 295원과 고속도로 E-pit 460원에서 각각 얼마를 내는지, 민간 사업자 단가까지 한 표로 정리했습니다.",
+      "url": "https://geolab-biiiiz.github.io/blog/ev-charging-cost-2026/",
+      "source": "blog-src/posts/ev-charging-cost-2026.md"
+    }
+  ]
+}
