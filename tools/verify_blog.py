@@ -23,6 +23,7 @@ PAGES = [
     ("blog-index", "/blog/"),
     ("post-ev", "/blog/ev-charging-cost-2026/"),
     ("post-airport", "/blog/incheon-airport-transfer-2026/"),
+    ("post-parking", "/blog/public-parking-discount-2026/"),
     ("blog-about", "/blog/about/"),
     ("blog-privacy", "/blog/privacy/"),
 ]

@@ -63,15 +63,21 @@
   <!-- blog:start — tools/build_blog.py가 자동으로 채웁니다 (직접 수정 금지) -->
   <url>
     <loc>https://geolab-biiiiz.github.io/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://geolab-biiiiz.github.io/blog/about/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://geolab-biiiiz.github.io/blog/public-parking-discount-2026/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://geolab-biiiiz.github.io/blog/incheon-airport-transfer-2026/</loc>
@@ -87,7 +93,7 @@
   </url>
   <url>
     <loc>https://geolab-biiiiz.github.io/blog/privacy/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
