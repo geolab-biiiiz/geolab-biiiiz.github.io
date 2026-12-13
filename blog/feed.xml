@@ -5,8 +5,15 @@
     <link>https://geolab-biiiiz.github.io/blog/</link>
     <description>전기차 충전요금, 공항 가는 길, 주차비처럼 매달 조용히 새는 생활비를 공개 요금표와 숫자로 따져 보는 블로그입니다. 글마다 바로 계산해 볼 수 있는 무료 계산기를 연결합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 16:31:48 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:57:19 +0900</lastBuildDate>
     <atom:link href="https://geolab-biiiiz.github.io/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>자동차세 연납 2027: 2,000cc가 1월에 내면 23,790원, 3월이면 19,590원 아끼는 계산</title>
+      <link>https://geolab-biiiiz.github.io/blog/car-tax-prepayment-2027/</link>
+      <guid isPermaLink="true">https://geolab-biiiiz.github.io/blog/car-tax-prepayment-2027/</guid>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0900</pubDate>
+      <description>2027년 1월 16~31일 자동차세 연납을 신청하면 2,000cc 신차 연세액 52만원에서 2만 3,790원이 줄어듭니다. 3월이면 1만 9,590원, 9월이면 6,500원. 지방세법 세율·차령 경감·334/365 계산과 12월 2기분 일정까지 숫자로 정리했습니다.</description>
+    </item>
     <item>
       <title>공영주차장 요금 감면 2026: 2시간 9,600원이 경차 4,800원, 장애인 1,920원이 되는 계산</title>
       <link>https://geolab-biiiiz.github.io/blog/public-parking-discount-2026/</link>

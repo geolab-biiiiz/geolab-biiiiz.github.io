@@ -21,6 +21,7 @@ SHOTS = ROOT / "screenshots"
 
 PAGES = [
     ("blog-index", "/blog/"),
+    ("post-cartax", "/blog/car-tax-prepayment-2027/"),
     ("post-ev", "/blog/ev-charging-cost-2026/"),
     ("post-airport", "/blog/incheon-airport-transfer-2026/"),
     ("post-parking", "/blog/public-parking-discount-2026/"),
